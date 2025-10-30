@@ -1,0 +1,30 @@
+Business name:
+- Capital such as KFC vs non capital
+
+ABN:
+- 11 digits
+- GST
+- Standalone, HO/Branch, Franchise
+- Business status: Active/Inactive/Closed
+
+URL: Business URL > Facebook URL
+
+Business address:
+- Chains: Merchant Name + Suburb/Shopping Centre/Street name vs "merchant name + Australia"
+- Street number + Street Name + Suburb + Post Code + Country such as 284 George Street, Central Dunedin, Dunedin 9016, New Zealand (or) 56 Avenue Road, Mosman NSW 2088, Australia
+
+Email: Customer service email customer.service@ > Other emails
+- Business/Facebook/Instagram/Shopping centre listing websites
+
+Phone::
+- Toll Free Number > Landline > Mobile Number
+- Area phone number
+
+Opening Hours:
+- Monday - Friday => ['Monday: 9:30 AM – 4:00 PM', 'Tuesday: 9:30 AM – 4:00 PM', 'Wednesday: 9:30 AM – 4:00 PM', 'Thursday: 9:30 AM – 4:00 PM', 'Friday: 9:30 AM – 5:00 PM', 'Saturday: Closed', 'Sunday: Closed']
+
+Other fields: Repeating the business description, junk fields, brackets
+
+Validation => ? Manual checking
+Claude Haiku => Validation? Prompt engineering ? Fallback ? Enhance context
+Broaden sources besides Google Search, Facebook, Instagram, prioritization, to AUS or NZ merchants only

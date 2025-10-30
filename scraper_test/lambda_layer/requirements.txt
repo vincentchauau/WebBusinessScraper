@@ -1,0 +1,15 @@
+pandas
+boto3
+pydantic
+rapidfuzz
+Levenshtein
+tiktoken
+
+beautifulsoup4
+requests
+fastapi
+uvicorn
+mangum
+aiofiles
+aiohttp
+python-multipart

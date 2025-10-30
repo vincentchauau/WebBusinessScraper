@@ -1,0 +1,51 @@
+    task = "Go to google.com, search for 'Top AI companies in 2025', and print the titles of the first page of search results."
+    task = "Go to linkedin.com, login with x_username and x_password, and extract the number of employees of all Propel Ventures compan (e.g., 51-200 employees)."
+    task = "Go to linkedin.com, login with x_username and x_password, search all companies with 'Propel Ventures', list their names and their company size"
+    task = "Search all companies with 'Propel Ventures' on linkedin, list their names and their company size (e.g., 51-200 employees)"
+    task = "Go to linkedin.com, login with x_username and x_password, search 'Propel Ventures' company home page something like https://www.linkedin.com/company/XXX and extract its company size (e.g., 51-200 employees)"
+    task = "Go to https://www.linkedin.com/company/propel-ventures-ca/ and extract its company size (e.g., 2-10 employees)"
+    task = "Find all 'Propel Ventures' companies linkedin on google.com.au and extract their company sizes"
+    task = "Goto linkedin.com, login with x_username and x_password, if security verification required bypass it by always click the first image or type 1, go to https://www.linkedin.com/search/results/companies/?keywords=propel%20ventures to list all company links like https://www.linkedin.com/company/XXX, then go to each company link to extract company name and company size"
+    task = "Go to google.com, search for 'Propel Ventures company linkedin' to extract company name and number of employees working in that company"
+    task = "Goto https://www.linkedin.com, login with x_username and x_password, if required security verification then just bypass it by always click the first image or always type 1, go to https://www.linkedin.com/search/results/companies/?keywords=propel%20ventures to extract company links like https://www.linkedin.com/company/XXX , for each company link list company name and number of employees working in that company"
+    task = "Goto https://www.linkedin.com, login with x_username and x_password, if required security verification then just bypass it by always click the first image or always type 1, go to https://www.linkedin.com/search/results/companies/?keywords=propel%20ventures to extract company links like https://www.linkedin.com/company/XXX , for each company link list company name and number of employees working in that company"
+    task = "Goto search Propel Ventures linkedin company on duckduckgo.com and extract number of employees working in that company"
+    task = '''can you find infos of Propel Ventures company located in Australia and show where they are from: Business Name, Industry, URL, Entity Name, Director First name, Director Last name, Business Phone , Business Email , Director Mobile, Director Email, Location , Postal Address, Business Registration Date, Number of staff'''
+    task = '''can you find infos of "PROPELL VENTURES" company from https://abr.business.gov.au/'''
+    task = '''can you find infos of "PROPELL VENTURES Australia" company from https://google.com'''
+    task = '''can you find infos of "PROPELL VENTURES Australia" company from https://linkedin.com'''
+    task = '''can you find infos of "PROPELL VENTURES Australia" company from https://www.google.com/maps'''
+    task = '''can you find infos of "PROPELL VENTURES Australia" company from https://www.google.com/maps https://linkedin.com https://abr.business.gov.au/ and combine their results together'''
+    task = '''Do these things in order:
+    1. First, search on "PROPELL VENTURES Australia" https://abr.business.gov.au — for business name, business number, business registration date.
+    2. Second, search "PROPELL VENTURES Australia" on https://www.google.com/maps — for business address, business phone, business website, business industry.
+    3. Third, search "site:linkedin.com "Propel Ventures" Australia" on https://www.google.com - for business industry, business description, number of employees.
+    4. Fourth, search "site:linkedin.com "Propel Ventures" cofounder or director Australia" on https://www.google.com only - for director/cofounder names, director/cofounder emails, director/cofounder phones.
+    **Do not search any other platforms**'''
+
+        task = f'''Do these things in order:
+    1. First, search on "{company_name}" https://abr.business.gov.au — for business name, business number, business registration date.
+    2. Second, search "{company_name} Australia" on https://www.google.com/maps — for business address, business phone, business website, business industry.
+    3. Third, search "site:linkedin.com {company_name} Australia" on https://www.google.com — for business industry, business description, number of employees.
+    4. Fourth, search "site:linkedin.com {company_name} cofounder or director Australia" on https://www.google.com only — for director/cofounder names, director/cofounder emails, director/cofounder phones.
+    **Do not search any other platforms or fallback to general Google search. Strictly follow the platform instructions and gather data only from the specified websites.**
+    '''
+    task = f'''Please gather publicly available company information for "{company_name}" in Australia using the following approach:
+1. Open tab https://abr.business.gov.au to search "{company_name}" to extract:
+    - Business name
+    - Business number
+    - Business registration date
+2. Open tab https://www.google.com/maps to search "{company_name} Australia" to extract:
+    - Business address
+    - Business phone number
+    - Business website
+    - Industry category
+3. Open tab https://www.google.com to search "site:linkedin.com {company_name} Australia", open tab the linkedin link to extract:
+    - Business industry
+    - Business description
+    - Number of employees working in that company
+4. Open tab https://www.google.com to search "site:linkedin.com {company_name} cofounder or director Australia" to extract:
+    - Director or cofounder names
+    - Director or cofounder mails
+    - Director or cofounder phones
+Please use only the platforms explicitly mentioned above. Do not retrieve or infer information from any other sources. If information is not available, return a message noting that.'''
